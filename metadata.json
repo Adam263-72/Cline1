@@ -1,0 +1,6 @@
+{
+  "name": "Saad Dental Clinic",
+  "description": "Premium cosmetic and restorative dental clinic specializing in luxury medical care based in Achrafieh, Beirut.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
